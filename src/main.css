@@ -1,0 +1,173 @@
+.time-bar {
+  background-color:transparent;
+  color:black;
+  padding: 8px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 16px;
+  position: fixed;
+  top: 0;
+  width: 500px;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  margin-left: 30%;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f3f4f6;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.header h2 {
+  font-size: 1.6rem;
+}
+
+.header p {
+  color: #666;
+  margin: 4px 0;
+}
+
+.header .greeting {
+  font-weight: 600;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.left h1 {
+  font-size: 6rem;
+  margin: 0;
+}
+
+.details {
+  margin-top: 10px;
+  color: #666;
+  font-size: 1rem;
+  display: flex;
+  gap: 20px;
+}
+
+.condition {
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.right-info {
+  text-align: right;
+}
+
+.right-info .temp {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.sub {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.hourly {
+  margin-top: 40px;
+}
+
+.hourly h3 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.hourly-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.hour-card {
+  background: #f9fafb;
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.hour-temp {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.hour-cond {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.weekly {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+  padding-top: 20px;
+}
+
+.day-card {
+  text-align: center;
+}
+
+.day {
+  font-weight: 600;
+}
+
+.day-temp {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.day-cond {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right-info {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+
+
